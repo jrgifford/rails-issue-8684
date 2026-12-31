@@ -1,136 +1,279 @@
 GIT
-  remote: git://github.com/rails/activerecord-deprecated_finders.git
-  revision: 2c4ebb2e79095efdd189c08861e3e7f694c52215
+  remote: https://github.com/rails/activerecord-deprecated_finders.git
+  revision: 041c83c9dce8e17b8e1216adfaff48cc9debac02
   specs:
-    activerecord-deprecated_finders (0.0.1)
+    activerecord-deprecated_finders (1.0.4)
 
 GIT
-  remote: git://github.com/rails/arel.git
-  revision: 38d0a222e275d917a2c1d093b24457bafb600a00
+  remote: https://github.com/rails/arel.git
+  revision: aae413b0339417d4d23a07f3bf902341bd452c24
   specs:
-    arel (3.0.2.20120819075748)
+    arel (10.0.0.pre)
+      activerecord (>= 6.a)
 
 GIT
-  remote: git://github.com/rails/coffee-rails.git
-  revision: 052634e6d02d4800d7b021201cc8d5829775b3cd
+  remote: https://github.com/rails/coffee-rails.git
+  revision: cc4632da46ab1dfe30b26efdc7f6824c5bfdf3ea
   specs:
-    coffee-rails (4.0.0.beta)
+    coffee-rails (5.0.0)
       coffee-script (>= 2.2.0)
-      railties (>= 4.0.0.beta, < 5.0)
+      railties (>= 5.2.0)
 
 GIT
-  remote: git://github.com/rails/rails.git
-  revision: bb38df89bfbfc37913babe2edf6ad73b0dc80358
+  remote: https://github.com/rails/rails.git
+  revision: 919e3fbe2d9245899e7875674dca0ce2ceb2ae8f
   specs:
-    actionmailer (4.0.0.beta)
-      actionpack (= 4.0.0.beta)
-      mail (~> 2.5.3)
-    actionpack (4.0.0.beta)
-      activesupport (= 4.0.0.beta)
-      builder (~> 3.1.0)
-      erubis (~> 2.7.0)
-      rack (~> 1.4.1)
-      rack-test (~> 0.6.1)
-    activemodel (4.0.0.beta)
-      activesupport (= 4.0.0.beta)
-      builder (~> 3.1.0)
-    activerecord (4.0.0.beta)
-      activemodel (= 4.0.0.beta)
-      activerecord-deprecated_finders (= 0.0.1)
-      activesupport (= 4.0.0.beta)
-      arel (~> 3.0.2)
-    activesupport (4.0.0.beta)
-      i18n (~> 0.6)
-      minitest (~> 4.1)
-      multi_json (~> 1.3)
-      thread_safe (~> 0.1)
-      tzinfo (~> 0.3.33)
-    rails (4.0.0.beta)
-      actionmailer (= 4.0.0.beta)
-      actionpack (= 4.0.0.beta)
-      activerecord (= 4.0.0.beta)
-      activesupport (= 4.0.0.beta)
-      bundler (>= 1.2.2, < 2.0)
-      railties (= 4.0.0.beta)
-      sprockets-rails (~> 2.0.0.rc1)
-    railties (4.0.0.beta)
-      actionpack (= 4.0.0.beta)
-      activesupport (= 4.0.0.beta)
-      rake (>= 0.8.7)
-      rdoc (~> 3.4)
-      thor (>= 0.15.4, < 2.0)
+    actioncable (8.2.0.alpha)
+      actionpack (= 8.2.0.alpha)
+      activesupport (= 8.2.0.alpha)
+      nio4r (~> 2.0)
+      websocket-driver (>= 0.6.1)
+      zeitwerk (~> 2.6)
+    actionmailbox (8.2.0.alpha)
+      actionpack (= 8.2.0.alpha)
+      activejob (= 8.2.0.alpha)
+      activerecord (= 8.2.0.alpha)
+      activestorage (= 8.2.0.alpha)
+      activesupport (= 8.2.0.alpha)
+      mail (>= 2.8.0)
+    actionmailer (8.2.0.alpha)
+      actionpack (= 8.2.0.alpha)
+      actionview (= 8.2.0.alpha)
+      activesupport (= 8.2.0.alpha)
+      mail (>= 2.8.0)
+      rails-dom-testing (~> 2.2)
+    actionpack (8.2.0.alpha)
+      actionview (= 8.2.0.alpha)
+      activesupport (= 8.2.0.alpha)
+      nokogiri (>= 1.8.5)
+      rack (>= 2.2.4)
+      rack-session (>= 1.0.1)
+      rack-test (>= 0.6.3)
+      rails-dom-testing (~> 2.2)
+      rails-html-sanitizer (~> 1.7)
+      useragent (~> 0.16)
+    actiontext (8.2.0.alpha)
+      action_text-trix (~> 2.1.16)
+      actionpack (= 8.2.0.alpha)
+      activerecord (= 8.2.0.alpha)
+      activestorage (= 8.2.0.alpha)
+      activesupport (= 8.2.0.alpha)
+      globalid (>= 0.6.0)
+      nokogiri (>= 1.8.5)
+    actionview (8.2.0.alpha)
+      activesupport (= 8.2.0.alpha)
+      builder (~> 3.1)
+      erubi (~> 1.11)
+      herb (>= 0.10)
+      prism
+      rails-dom-testing (~> 2.2)
+      rails-html-sanitizer (~> 1.7, >= 1.7.2)
+    activejob (8.2.0.alpha)
+      activesupport (= 8.2.0.alpha)
+      globalid (>= 1.4.0)
+    activemodel (8.2.0.alpha)
+      activesupport (= 8.2.0.alpha)
+    activerecord (8.2.0.alpha)
+      activemodel (= 8.2.0.alpha)
+      activesupport (= 8.2.0.alpha)
+      timeout (>= 0.4.0)
+    activestorage (8.2.0.alpha)
+      actionpack (= 8.2.0.alpha)
+      activejob (= 8.2.0.alpha)
+      activerecord (= 8.2.0.alpha)
+      activesupport (= 8.2.0.alpha)
+      marcel (~> 2.0)
+    activesupport (8.2.0.alpha)
+      base64
+      bigdecimal
+      concurrent-ruby (~> 1.0, >= 1.3.1)
+      drb
+      i18n (>= 1.6, < 2)
+      json
+      logger (>= 1.4.2)
+      minitest (>= 5.1)
+      psych (>= 4)
+      ractor-dispatch (>= 0.3.0)
+      securerandom (>= 0.3)
+      tzinfo (~> 2.0, >= 2.0.5)
+      uri (>= 0.13.1)
+    rails (8.2.0.alpha)
+      actioncable (= 8.2.0.alpha)
+      actionmailbox (= 8.2.0.alpha)
+      actionmailer (= 8.2.0.alpha)
+      actionpack (= 8.2.0.alpha)
+      actiontext (= 8.2.0.alpha)
+      actionview (= 8.2.0.alpha)
+      activejob (= 8.2.0.alpha)
+      activemodel (= 8.2.0.alpha)
+      activerecord (= 8.2.0.alpha)
+      activestorage (= 8.2.0.alpha)
+      activesupport (= 8.2.0.alpha)
+      bundler (>= 1.15.0)
+      railties (= 8.2.0.alpha)
+    railties (8.2.0.alpha)
+      actionpack (= 8.2.0.alpha)
+      activesupport (= 8.2.0.alpha)
+      irb (~> 1.13)
+      prism
+      rackup (>= 1.0.0)
+      rake (>= 12.2)
+      thor (~> 1.0, >= 1.2.2)
+      tsort (>= 0.2)
+      zeitwerk (~> 2.6)
 
 GIT
-  remote: git://github.com/rails/sass-rails.git
-  revision: ae8138a89cac397c0df903dd533e2862902ce8f5
+  remote: https://github.com/rails/sass-rails.git
+  revision: 551251bddec4d6b75446cb1c1630ed26e5318f8e
   specs:
-    sass-rails (4.0.0.beta)
-      railties (>= 4.0.0.beta, < 5.0)
-      sass (>= 3.1.10)
-      sprockets-rails (~> 2.0.0.rc0)
-      tilt (~> 1.3)
+    sass-rails (6.0.0)
+      sassc-rails (~> 2.1, >= 2.1.1)
 
 GIT
-  remote: git://github.com/rails/sprockets-rails.git
-  revision: 0228520f9559c7fb6680de8f58357010ed31bebf
+  remote: https://github.com/rails/sprockets-rails.git
+  revision: f9766f7fa993198e5858020fc9d1c1749b7c96b9
   specs:
-    sprockets-rails (2.0.0.rc1)
-      actionpack (>= 3.0)
-      activesupport (>= 3.0)
-      sprockets (~> 2.8)
+    sprockets-rails (3.5.2)
+      actionpack (>= 6.1)
+      activesupport (>= 6.1)
+      sprockets (>= 3.0.0)
 
 GEM
   remote: https://rubygems.org/
   specs:
-    atomic (1.0.1)
-    builder (3.1.4)
+    action_text-trix (2.1.21)
+      railties
+    base64 (0.3.0)
+    bigdecimal (4.1.4)
+    builder (3.3.0)
     coffee-script (2.2.0)
       coffee-script-source
       execjs
     coffee-script-source (1.4.0)
-    erubis (2.7.0)
+    concurrent-ruby (1.3.8)
+    crass (1.0.10)
+    date (3.7.1)
+    drb (2.3.2)
+    erb (6.1.0)
+    erubi (1.13.1)
     execjs (1.4.0)
       multi_json (~> 1.0)
-    hike (1.2.1)
-    i18n (0.6.1)
-    jquery-rails (2.1.4)
-      railties (>= 3.0, < 5.0)
+    ffi (1.17.4)
+    globalid (1.5.0)
+      activesupport (>= 6.1)
+    herb (0.12.0)
+    i18n (1.15.2)
+      concurrent-ruby (~> 1.0)
+    io-console (0.9.6)
+    irb (1.19.0)
+      pp (>= 0.6.0)
+      prism (>= 1.3.0)
+      rdoc (>= 4.0.0)
+      reline (>= 0.4.2)
+    jquery-rails (4.4.0)
+      rails-dom-testing (>= 1, < 3)
+      railties (>= 4.2.0)
       thor (>= 0.14, < 2.0)
-    json (1.7.6)
-    mail (2.5.3)
-      i18n (>= 0.4.0)
-      mime-types (~> 1.16)
-      treetop (~> 1.4.8)
-    mime-types (1.19)
-    minitest (4.3.3)
-    multi_json (1.5.0)
-    polyglot (0.3.3)
-    rack (1.4.1)
-    rack-test (0.6.2)
-      rack (>= 1.0)
-    rake (10.0.3)
-    rdoc (3.12)
-      json (~> 1.4)
-    sass (3.2.4)
-    sprockets (2.8.2)
-      hike (~> 1.2)
-      multi_json (~> 1.0)
-      rack (~> 1.0)
-      tilt (~> 1.1, != 1.3.0)
+    json (3.3.2)
+    logger (1.7.0)
+    loofah (2.25.3)
+      crass (~> 1.0.2)
+      nokogiri (>= 1.19.5)
+    mail (2.9.1)
+      logger
+      mini_mime (>= 0.1.1)
+      net-imap
+      net-pop
+      net-smtp
+    marcel (2.1.0)
+    mini_mime (1.1.5)
+    mini_portile2 (2.8.9)
+    minitest (6.1.0)
+      drb (~> 2.0)
+      prism (>= 1.5, < 3)
+    multi_json (1.21.2)
+    net-imap (0.7.0)
+      date
+      net-protocol
+    net-pop (0.1.2)
+      net-protocol
+    net-protocol (0.4.0)
+      timeout
+    net-smtp (0.5.2)
+      net-protocol
+    nio4r (2.8.1)
+    nokogiri (1.20.0)
+      mini_portile2 (~> 2.8.2)
+      racc (~> 1.4)
+    pp (0.6.4)
+      prettyprint
+    prettyprint (0.2.1)
+    prism (2.3.0)
+    psych (5.5.5)
+      date
+      stringio
+    racc (1.8.1)
+    rack (3.2.9)
+    rack-session (2.1.2)
+      base64 (>= 0.1.0)
+      rack (>= 3.0.0)
+    rack-test (2.3.0)
+      rack (>= 1.3)
+    rackup (2.3.1)
+      rack (>= 3)
+    ractor-dispatch (0.3.0)
+    rails-dom-testing (2.3.0)
+      activesupport (>= 5.0.0)
+      minitest
+      nokogiri (>= 1.6)
+    rails-html-sanitizer (1.7.2)
+      loofah (~> 2.25, >= 2.25.3)
+      nokogiri (>= 1.15.7, != 1.16.7, != 1.16.6, != 1.16.5, != 1.16.4, != 1.16.3, != 1.16.2, != 1.16.1, != 1.16.0.rc1, != 1.16.0)
+    rake (13.4.2)
+    rbs (4.4.1)
+      logger
+      prism (>= 1.6.0)
+      tsort
+    rdoc (8.2.0)
+      erb
+      prism (>= 1.6.0)
+      rbs (>= 4.0.0)
+      tsort
+    reline (0.8.0)
+      io-console (~> 0.9)
+    sassc (2.4.0)
+      ffi (~> 1.9)
+    sassc-rails (2.1.2)
+      railties (>= 4.0.0)
+      sassc (>= 2.0)
+      sprockets (> 3.0)
+      sprockets-rails
+      tilt
+    securerandom (0.4.1)
+    sprockets (4.4.1)
+      concurrent-ruby (~> 1.1)
+      logger
+      rack (>= 2.2.4, < 4)
     sqlite3 (1.3.6)
-    thor (0.16.0)
-    thread_safe (0.1.0)
-      atomic
+    stringio (3.2.3)
+    thor (1.5.0)
     tilt (1.3.3)
-    treetop (1.4.12)
-      polyglot
-      polyglot (>= 0.3.1)
+    timeout (0.6.1)
+    tsort (0.2.0)
     turbolinks (0.6.1)
       coffee-rails
-    tzinfo (0.3.35)
+    tzinfo (2.0.6)
+      concurrent-ruby (~> 1.0)
     uglifier (1.3.0)
       execjs (>= 0.3.0)
       multi_json (~> 1.0, >= 1.0.2)
+    uri (1.1.4)
+    useragent (0.16.11)
+    websocket-driver (0.9.2)
+      base64
+      websocket-extensions (>= 0.2.0)
+    websocket-extensions (0.3.0)
+    zeitwerk (2.8.4)
 
 PLATFORMS
   ruby
